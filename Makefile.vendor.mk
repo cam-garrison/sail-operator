@@ -1,4 +1,4 @@
-VERSION = 3.5.100
+VERSION = 3.5.99
 OPERATOR_NAME = servicemeshoperator3
 CHANNELS = "stable,stable-3.5"
 DEFAULT_CHANNEL=stable
